@@ -1,0 +1,14 @@
+Category,Part,Quantity,Package,Unit Cost (USD) Est.,Total Cost (USD) Est.,Notes
+MCU,ESP32-S3-WROOM-1-N16R8,1,Module,3.50,3.50,16 MB flash / 8 MB PSRAM; RGB LCD peripheral; UART bootloader in ROM
+Display,4.3 inch 800x480 RGB LCD panel,1,40-pin FPC,8.00-12.00,8.00-12.00,Bare panel (no controller board); capacitive touch; GT911 or CST340
+Power,AMS1117-3.3 LDO regulator,1,SOT-223,0.20,0.20,5V to 3.3V; 1A max; powers ESP32 + touch controller
+Connector,40-pin FPC connector,1,0.5mm pitch SMD,0.30,0.30,LCD panel RGB interface
+Connector,JST-PH 6-pin header,1,Through-hole 2.0mm,0.25,0.25,Host MCU connection (UART + EN + GPIO0 + 5V + GND)
+Active,N-channel MOSFET (2N7002),1,SOT-23,0.05,0.05,Backlight PWM switching
+Passive,10k ohm resistor,2,0603,0.01,0.02,Pull-ups for EN + GPIO0
+Passive,1uF ceramic capacitor,2,0603,0.02,0.04,Decoupling for EN + GPIO0
+Passive,22uF ceramic capacitor,4,0805,0.10,0.40,ESP32 VDD pin group decoupling
+Passive,100nF ceramic capacitor,10,0402,0.01,0.10,Local decoupling (ESP32 + touch + regulator)
+Passive,10uF ceramic capacitor,1,0805,0.05,0.05,5V input bulk capacitor
+Passive,Ferrite bead,1,0805,0.10,0.10,Backlight power filtering
+Passive,Backlight current resistor,1,0805,0.01,0.01,Sets LED current per panel datasheet
